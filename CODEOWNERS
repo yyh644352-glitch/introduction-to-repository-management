@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @yyh644352-glitch
+/src/backend/database.py      @yyh644352-glitch
+/src/backend/routers/auth.py  @yyh644352-glitch
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @yyh644352-glitch
